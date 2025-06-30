@@ -16,7 +16,7 @@ Clean GUI built with Tkinter.
 
 Clone this repository:
 
-git clone https://github.com/yourusername/youtube-video-downloader.git
+git clone https://github.com/rajputaman-hup/Youtube_Downloader
 
 Navigate to the project directory:
 
